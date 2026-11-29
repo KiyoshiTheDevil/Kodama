@@ -111,6 +111,7 @@ main h1 + .lead { color:var(--t2); font-size:17px; margin:-28px auto 30px; max-w
 .next-dl a.main:hover { background:#b0ef86; }
 .next-dl svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
 .next-meta { margin:12px 0 0; font-size:13px; color:var(--t3); }
+.next-note { margin:12px auto 0; max-width:440px; font-size:12.5px; line-height:1.5; color:var(--t3); }
 .next-meta a { color:var(--t2); text-decoration:underline; text-underline-offset:3px; }
 .next-h { font-size:22px; margin:72px 0 18px; letter-spacing:-.01em; }
 

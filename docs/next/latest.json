@@ -1,20 +1,75 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "notes": {
     "en": [
-      "Linux: the sign-in window no longer stays black",
-      "Linux: the tray menu works (Plasma, and GNOME with the AppIndicator extension)",
-      "Linux: updates install themselves, the folder is replaced and Kodama Next starts again"
+      "macOS version (Apple Silicon)",
+      "Audio tracks: the original language plays; another track can be picked per song, the default is in the settings",
+      "Search in playlists and albums (desktop)",
+      "Spicy Lyrics for everyone",
+      "Updates show what's new first, and download inside that window",
+      "The sign-in window speaks the app's language",
+      "Songs skipping mid-way when loading failed (desktop)",
+      "Play doing nothing after a loading error, e.g. with earphones back from their case (Android)",
+      "Slow start where YouTube is throttled",
+      "Back gesture needing two presses (Android)",
+      "Hebrew lyrics in a fitting font",
+      "Kodama's icon on Windows and Linux windows"
     ],
     "de": [
-      "Linux: Das Anmeldefenster bleibt nicht mehr schwarz",
-      "Linux: Das Tray-Menü funktioniert (Plasma, und GNOME mit der AppIndicator-Erweiterung)",
-      "Linux: Updates installieren sich selbst, der Ordner wird ersetzt und Kodama Next startet neu"
+      "macOS-Version (Apple Silicon)",
+      "Tonspuren: Die Originalsprache spielt, pro Song lässt sich eine andere wählen, der Standard steht in den Einstellungen",
+      "Suche in Playlists und Alben (Desktop)",
+      "Spicy Lyrics für alle",
+      "Updates zeigen zuerst, was neu ist, und laden in diesem Fenster herunter",
+      "Das Anmeldefenster spricht die Sprache der App",
+      "Songs sprangen mitten im Song weiter, wenn das Laden scheiterte (Desktop)",
+      "Play tat nach einem Ladefehler nichts, etwa wenn die Kopfhörer aus der Ladeschale zurückkamen (Android)",
+      "Langsamer Start, wo YouTube gedrosselt ist",
+      "Zurück-Geste brauchte zwei Anläufe (Android)",
+      "Hebräische Liedtexte in passender Schrift",
+      "Kodama-Symbol an den Fenstern unter Windows und Linux"
+    ]
+  },
+  "added": {
+    "en": [
+      "macOS version (Apple Silicon)",
+      "Audio tracks: the original language plays; another track can be picked per song, the default is in the settings",
+      "Search in playlists and albums (desktop)",
+      "Spicy Lyrics for everyone",
+      "Updates show what's new first, and download inside that window",
+      "The sign-in window speaks the app's language"
+    ],
+    "de": [
+      "macOS-Version (Apple Silicon)",
+      "Tonspuren: Die Originalsprache spielt, pro Song lässt sich eine andere wählen, der Standard steht in den Einstellungen",
+      "Suche in Playlists und Alben (Desktop)",
+      "Spicy Lyrics für alle",
+      "Updates zeigen zuerst, was neu ist, und laden in diesem Fenster herunter",
+      "Das Anmeldefenster spricht die Sprache der App"
+    ]
+  },
+  "fixed": {
+    "en": [
+      "Songs skipping mid-way when loading failed (desktop)",
+      "Play doing nothing after a loading error, e.g. with earphones back from their case (Android)",
+      "Slow start where YouTube is throttled",
+      "Back gesture needing two presses (Android)",
+      "Hebrew lyrics in a fitting font",
+      "Kodama's icon on Windows and Linux windows"
+    ],
+    "de": [
+      "Songs sprangen mitten im Song weiter, wenn das Laden scheiterte (Desktop)",
+      "Play tat nach einem Ladefehler nichts, etwa wenn die Kopfhörer aus der Ladeschale zurückkamen (Android)",
+      "Langsamer Start, wo YouTube gedrosselt ist",
+      "Zurück-Geste brauchte zwei Anläufe (Android)",
+      "Hebräische Liedtexte in passender Schrift",
+      "Kodama-Symbol an den Fenstern unter Windows und Linux"
     ]
   },
   "downloads": {
-    "windows": "https://github.com/KiyoshiTheDevil/Kodama/releases/download/next-v0.1.2/Kodama-Next-0.1.2-Setup.exe",
-    "android": "https://github.com/KiyoshiTheDevil/Kodama/releases/download/next-v0.1.2/Kodama-Pocket-0.1.2.apk",
-    "linux": "https://github.com/KiyoshiTheDevil/Kodama/releases/download/next-v0.1.2/kodama-next-0.1.2-linux-x64.tar.gz"
+    "windows": "https://github.com/KiyoshiTheDevil/Kodama/releases/download/next-v0.1.3/Kodama-Next-0.1.3-Setup.exe",
+    "android": "https://github.com/KiyoshiTheDevil/Kodama/releases/download/next-v0.1.3/Kodama-Pocket-0.1.3.apk",
+    "linux": "https://github.com/KiyoshiTheDevil/Kodama/releases/download/next-v0.1.3/kodama-next-0.1.3-linux-x64.tar.gz",
+    "macos": "https://github.com/KiyoshiTheDevil/Kodama/releases/download/next-v0.1.3/Kodama-Next-0.1.3.dmg"
   }
 }

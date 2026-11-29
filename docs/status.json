@@ -9,7 +9,7 @@
   "platforms": [
     { "name": "Windows", "stage": "Testing" },
     { "name": "Android", "stage": "Testing" },
-    { "name": "macOS", "stage": "Planning" },
+    { "name": "macOS", "stage": "Testing" },
     {
       "name": "Linux",
       "stage": "Testing",
